@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on [BeamNG.ai](https://github.com/salihsavuran/BeamNG.ai)
 
-- 🌱 I’m currently learning **Python**
+- 🌱 I’m currently learning **Python**, **C/C++**
 
 - 📫 How to reach me **savuransalih_github@icloud.com**
 
